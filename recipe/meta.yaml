@@ -3,7 +3,7 @@
 
 package:
   name: r-ggfortify
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 555595f689338cf8ea78614f65d975a6c935bfd56045fc84309de4b0bd4ed5d7
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
